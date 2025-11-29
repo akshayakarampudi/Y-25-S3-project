@@ -1,0 +1,48 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual Medical System Login</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1>Virtual Medical System</h1>
+      <img 
+        src="https://media3.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" 
+        alt="Login Animation" 
+        class="login-gif"
+      >
+
+      <form id="loginForm">
+        <label for="role">Select Role:</label>
+        <select id="role" required>
+          <option value="">-- Choose Role --</option>
+          <option value="admin">Admin</option>
+          <option value="doctor">Doctor</option>
+          <option value="patient">Patient</option>
+          <option value="pharmacist">Pharamacist</option>
+        </select>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" placeholder="Enter Username" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter Password" required>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p class="note">
+        🧑‍💼 <b>Admin:</b> admin / 1234<br>
+        👨‍⚕️ <b>Doctor:</b> doctor / 1234<br>
+        🧍 <b>Patient:</b> patient / 1234<br>
+        💊 <b>Pharmacist:</b> pharmacist / 1234
+      </p>
+    </div>
+  </div>
+</body>
+</html>
